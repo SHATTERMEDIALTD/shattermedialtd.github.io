@@ -189,3 +189,14 @@
 #nine-arcade .na-shell.na-landscape .na-stage .na-card .na-stats{margin:6px 0}
 #nine-arcade .na-shell.na-landscape .na-stage .na-card .na-stats div{padding:5px}
 #nine-arcade .na-shell.na-landscape .na-stage .na-card .na-actions button{min-height:30px;padding:5px 8px;font-size:11px!important}
+
+/* Saved player controls. */
+#nine-arcade .na-control-settings{display:grid;gap:8px;margin:14px 0;padding:12px;background:#202322;border:1px solid #414742;border-radius:12px}
+#nine-arcade .na-control-settings b{font-size:13px;color:#e9f1e8}
+#nine-arcade .na-control-settings small{font-size:11px;color:#b8c2b8;line-height:1.4}
+#nine-arcade .na-scroll-choice,#nine-arcade .na-bindings{display:flex;gap:6px;flex-wrap:wrap}
+#nine-arcade .na-scroll-choice button,#nine-arcade .na-bindings button{flex:1;min-width:0;padding:8px 6px;min-height:38px;white-space:nowrap}
+#nine-arcade .na-control-settings button[aria-pressed=true]{background:#b7e6b1;color:#142318;border-color:#b7e6b1}
+#nine-arcade .na-control-settings [data-el=resetBindings]{justify-self:start;padding:6px 9px;min-height:28px;font-size:11px!important}
+#nine-arcade .na-shell.na-touch .na-key kbd{overflow-wrap:anywhere}
+#nine-arcade .na-shell.na-touch .na-chord small{white-space:normal;text-align:center;font-size:8px}
