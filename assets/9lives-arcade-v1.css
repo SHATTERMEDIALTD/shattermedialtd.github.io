@@ -200,3 +200,6 @@
 #nine-arcade .na-control-settings [data-el=resetBindings]{justify-self:start;padding:6px 9px;min-height:28px;font-size:11px!important}
 #nine-arcade .na-shell.na-touch .na-key kbd{overflow-wrap:anywhere}
 #nine-arcade .na-shell.na-touch .na-chord small{white-space:normal;text-align:center;font-size:8px}
+
+#nine-arcade .na-scroll-choice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#nine-arcade .na-scroll-choice[data-el="placement"]{grid-template-columns:repeat(3,minmax(0,1fr))}
