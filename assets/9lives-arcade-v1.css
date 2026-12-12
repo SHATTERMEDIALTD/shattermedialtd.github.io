@@ -226,3 +226,24 @@
 #nine-arcade .na-shell.na-landscape[data-keys="4"] .na-key[data-lane="3"]{grid-column:3;grid-row:2}
 #nine-arcade .na-shell.na-landscape[data-keys="4"] .na-chord{grid-column:1/4;grid-row:3;aspect-ratio:auto;height:34px;max-width:200px;flex-direction:row;border-radius:10px}
 #nine-arcade .na-shell.na-touch[data-keys="4"] .na-chord kbd{font-size:16px!important}
+
+/* Community library and public chart studio */
+#nine-arcade .na-community-tools{display:grid;gap:8px;margin-bottom:10px}
+#nine-arcade .na-community-tools input,#nine-arcade .na-community-editor input:not([type=checkbox]),#nine-arcade .na-community-editor select{box-sizing:border-box;width:100%;min-width:0;border:1px solid #465047;border-radius:8px;background:#1c241e;color:#fff;padding:10px;font:inherit}
+#nine-arcade .na-community-tools button{min-height:38px;background:#b7e6b1;color:#142318}
+#nine-arcade .na-community-editor{width:100%;box-sizing:border-box}
+#nine-arcade .na-create-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#nine-arcade .na-create-fields label{display:grid;gap:5px;font-size:12px;color:#d9e1d8}
+#nine-arcade .na-community-editor audio{width:100%;margin:12px 0}
+#nine-arcade .na-create-actions{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}
+#nine-arcade .na-create-actions button{min-height:40px}
+#nine-arcade [data-c=pads] button{flex:1;min-height:58px;font-size:22px!important;touch-action:none}
+#nine-arcade .na-create-list{max-height:160px;overflow:auto;background:#141815;border:1px solid #353d36;border-radius:8px}
+#nine-arcade .na-create-list:empty{display:none}
+#nine-arcade .na-create-list>div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 8px;border-bottom:1px solid #303830;font-size:12px}
+#nine-arcade .na-create-list button{padding:4px 8px;min-height:27px;font-size:11px!important}
+#nine-arcade .na-create-rights{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:#ddd;margin:14px 0}
+#nine-arcade .na-create-rights input{accent-color:#b7e6b1}
+#nine-arcade [data-c=status]{color:#b7e6b1;overflow-wrap:anywhere}
+#nine-arcade [data-el=communityTools][hidden],#nine-arcade [data-el=editor][hidden]{display:none!important}
+@media(max-width:540px){#nine-arcade .na-create-fields{grid-template-columns:1fr}}
